@@ -1,4 +1,4 @@
-## ABB free@home Addons
+== ABB free@home Addons ==
 
 The free@home smart house automation system can be extended with the use of addons, if desired.
 An ABB free@home Addon can be installed to the free@home System Access Point and can provide additional
@@ -12,13 +12,13 @@ System Access Point of the end-user and run there in a container. The addon as a
 therefore create and control (virtual) devices, communicate with external devices (e.g. using a
 REST API provided by that device) and so on.
 
-### Target audience
+=== Target audience ===
 
 This documentation describes how to develop new addons for the free@home system. As such, this documentation is aimed primarily at developers - device vendors or simply enthusiasts with basic development experience.
-No detailed knowledge of the free@home system is required, other than being able to use it. Some basic knowledge of TypeScript and Node.js are expected though, see the [prerequisites](https://github.com/Busch-Jaeger/free-at-home-addon-development-kit-documentation-preview/wiki/Prerequisites) for details.
+No detailed knowledge of the free@home system is required, other than being able to use it. Some basic knowledge of TypeScript and Node.js are expected though, see the [[Prerequisites|prerequisites]]. [prerequisites](https://github.com/Busch-Jaeger/free-at-home-addon-development-kit-documentation-preview/wiki/Prerequisites) for details.
 
-### Overview
+=== Overview ===
 
-To get started immediately, please refer to the [walkthrough](https://github.com/Busch-Jaeger/free-at-home-addon-development-kit-documentation-preview/wiki/Getting-started).
+To get started immediately, please refer to the [[Getting started|walkthrough]].
 
 The remainder of this documentation gives further details on ABB free@home Addons.
