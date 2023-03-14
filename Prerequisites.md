@@ -32,10 +32,10 @@ In the free@home next App
 enable the `Activate Local API` setting in the System Access Point settings,
 found under `More -> Installation Settings -> Local API`.
 
-![Screenshot of the More option in the app](enable_local_api_1.jpg "Enable Local API step 1: Open More page in the app")
-![Screenshot of the Installation Settings option in the app](enable_local_api_2.jpg "Enable Local API step 2: Open Installation Settings in the app")
-![Screenshot of the Local API option in the app](enable_local_api_3.jpg "Enable Local API step 3: Local API option in the app")
-![Screenshot of the Enable Local API Setting in the app](enable_local_api_4.jpg "Enable Local API step 4: Enable Local API setting in the app")
+![Screenshot of the More option in the app](https://user-images.githubusercontent.com/5108878/224989871-8446c218-7b53-4798-8554-2f837023ccc2.png)
+![Screenshot of the Installation Settings option in the app](https://user-images.githubusercontent.com/5108878/224989989-4058019f-aa94-4d70-8798-ad48f9a3e221.png)
+![Screenshot of the Local API option in the app](https://user-images.githubusercontent.com/5108878/224990012-53aa3637-c914-4426-bf57-c934c920a97d.png)
+![Screenshot of the Enable Local API Setting in the app](https://user-images.githubusercontent.com/5108878/224990021-d448cd39-1453-4c41-a90c-4e4de1fde445.png)
 
 ### Developer (addon development)
 
