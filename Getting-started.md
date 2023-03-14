@@ -13,7 +13,7 @@ This section is meant to get you started quickly with ABB free@home Addon develo
   beyond the scope of this document)
 
 - Activate the `Local API` in your System Access Point settings, see the
-  [prerequisites]({{<relref prerequisites>}}) for details
+  [prerequisites](https://github.com/Busch-Jaeger/free-at-home-addon-development-kit-documentation-preview/wiki/Prerequisites) for details
 
 - Basic knowledge of javascript / typescript is required
 
@@ -22,7 +22,7 @@ This section is meant to get you started quickly with ABB free@home Addon develo
 - An IDE with typescript support is recommended, this walkthrough uses and recommends
   [Visual Studio Code](https://code.visualstudio.com/download)
 
-Please refer to [prerequisites]({{<relref prerequisites>}}) for details.
+Please refer to [prerequisites](https://github.com/Busch-Jaeger/free-at-home-addon-development-kit-documentation-preview/wiki/Prerequisites) for details.
 
 ### Overview
 
